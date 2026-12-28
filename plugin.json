@@ -15,6 +15,7 @@
       "displayName": "HaryAI Video & Images",
       "displayNameZh": "HaryAI 视频和图片",
       "descriptionZh": "在 Mira 的任何会话里用 HaryAI 做视频和图片。智能体会先报价，等你同意再生成。",
+      "category": "design",
       "icon": "pro.mira/icon.png",
       "cover": "pro.mira/cover.jpg"
     }
