@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "haryai": {
+      "type": "http",
+      "url": "https://haryai.com/api/mcp"
+    }
+  }
+}
